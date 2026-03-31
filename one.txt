@@ -1,1 +1,3 @@
 First file of remote repositry git-journey
+1
+changes i did
