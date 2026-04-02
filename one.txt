@@ -5,3 +5,4 @@ changes i did
 HELLO
 
 New feature
+Addibg dark functionality feature
