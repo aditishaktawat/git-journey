@@ -3,3 +3,5 @@ First file of remote repositry git-journey
 changes i did
 
 HELLO
+
+New feature
